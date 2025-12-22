@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Hazi1</string>
+    <string-array name="currency">
+        <item>Euro</item>
+        <item>Dollar</item>
+        <item>Lej</item>
+        <item>Forint</item>
+        <item> </item>
+    </string-array>
+</resources>

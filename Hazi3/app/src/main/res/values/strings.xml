@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">ProductManagerApp</string>
+    <string name="prod_name">Név:</string>
+    <string name="prod_price">Ár:</string>
+    <string name="btn_add">Add product</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="btn_show">Show products</string>
+    <string name="no_products">Itt jelennek meg a termékek...</string>
+</resources>
